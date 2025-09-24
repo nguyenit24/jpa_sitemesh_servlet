@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<sitemesh>
+	<mapping path="/*" name="web" decorator="User.jsp" />
+	<mapping path="/admin/*" name="admin" decorator="Admin.jsp" />
+	<!-- Exclude path from decoration. -->
+	<mapping path="/api*" exclude="true" />
+<!-- 	<mapping path="/login*" exclude="true" />
+	<mapping path="/Login*" exclude="true" />
+	<mapping path="/Register*" exclude="true" />
+	<mapping path="/register*" exclude="true" />
+	<mapping path="/forgetpass*" exclude="true" /> -->
+</sitemesh>
